@@ -1,9 +1,7 @@
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?#0103
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AADE_62%7C490KB%2Fs%7CA001-260618%20%5B1456daaada6e%5D
 hysteria2://48139d20-931e-4e2b-83f5-8ea97d226c18@aestheticperforator.ru:8443?sni=aestheticperforator.ru&insecure=0&allowInsecure=0#%F0%9F%87%B8%F0%9F%87%AA%E7%91%9E%E5%85%B8%20baidu365.org%2013.26MB%2Fs
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@guide.blog-forme.ru:443#@OutlineReleasedKey
 hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3495.de2-vk6.wcloud.su:443?sni=cli3495.de2-vk6.wcloud.su&fm={#Бесплатный
-hysteria2://7f4686f2-2a5e-4eb7-971e-0b7404a742f1@77.73.70.123:443?sni=ru5.rapiragroup.top&alpn=h3#🇫🇮
 hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@berlin.stopurban.ru:443?insecure=1&sni=berlin.stopurban.ru&alpn=h3#🇺🇸
 hysteria2://BWAFlp8g53@hys28.wba-pn.ru:443?insecure=1#NL
 hysteria2://CnVfXXvMzh@hys13.wba-pn.ru:443?insecure=1&sni=hys13.wba-pn.ru#NL
