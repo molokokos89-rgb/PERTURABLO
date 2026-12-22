@@ -311,7 +311,8 @@ hy2://capadm402393c2%3AnAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8447?sni=vpn.local
 hy2://capadm541bb988%3A9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8445?insecure=1&obfs=salamander&obfs-password=lBMApke34h6s7Lsb&sni=vpn.local#@Ariston_ch-540ms
 hy2://capadm541bb988%3A9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8446?insecure=1&obfs=salamander&obfs-password=lBMApke34h6s7Lsb&sni=vpn.local#@Ariston_ch-589ms
 hy2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8445?obfs=salamander&obfs-password=BRSoROSPGCIHlaUB&insecure=1&sni=vpn.local#Notorgames_0
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%F0%9F%8C%80%20CYBERPORTAL%20%7C%20White%20Keys%20%23608%20t.me%2Frjsxrd
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#Notorgames_0
+hy2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%8C%80%20CYBERPORTAL%20%7C%20White%20Keys%20%23444%20t.me%2Frjsxrd
 hy2://e4e7866d-920b-4a53-a8e2-6ae9b2a42fc2@89.167.25.28:11004/?sni=fi-node.farnet.top#%F0%9F%93%8081%40oneclickvpnkeys
 hy2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&insecure=1&sni=127.0.0.1#Notorgames_0
 hy2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@sing-vlh.w-mebel.pro:443?sni=hy-direct-sg.w-mebel.pro#%5BOpenRay%5D%20%F0%9F%8C%90XX-2054
@@ -339,12 +340,11 @@ hysteria2://0puq3lmwv7qtp76t@assets.gateway-stream.com:52034?security=tls&obfs=s
 hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?sni=132.226.226.189%2Ckr%2Ckr%2Ckr&insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20hysteria2-2177800647
 hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@84.38.185.57:36117?obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d&sni=us3.lumacache.com&alpn=h3#🇺🇸
 hysteria2://1798449136:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3ASDVsCzn7Sbj0BdTtjc-6RIiXo4ceGFepXEbbqnGMYDU@84.38.185.57:36111/?sni=fr3.lumacache.com&obfs=salamander&obfs-password=2e97d5ef5c82bba8fb4bfdfd7c6d1cd9d0e662845a4bad65#🇫🇷
-hysteria2://1798449136:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@185.137.233.132:36112/?sni=us3.lumacache.com&obfs=salamander&obfs-password=1340d5a417ab755ba7296541c62ec631192bfaefa6ff06b3#🇺🇸
-hysteria2://184b710d-9dff-46f7-8d9e-8d9969412d17@189.74.114.212:54183?sni=edge.rivenelo.top&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
-hysteria2://1a0cb00d-d5fd-4df3-8529-c11937488ca7@edge.rivenelo.top:54183/?sni=edge.rivenelo.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://184b710d-9dff-46f7-8d9e-8d9969412d17@edge.rivenelo.top:54183?sni=edge.rivenelo.top#%40happ_tmn
 hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&security=tls&sni=152.69.231.175#@Ariston_ch-519ms
 hysteria2://202cabf5-3b83-4a32-8d8a-c675f63d5037@189.74.114.180:54183?sni=edge.rivenelo.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D%20t.me%2Frjsxrd
 hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9450?sni=sub.mogg-vpn.ru&insecure=0#ProxyRift%20082
 hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9451/?sni=sub.mogg-vpn.ru#🇳🇱
 hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9452/?sni=sub.mogg-vpn.ru#🇳🇱
 hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9453/?sni=sub.mogg-vpn.ru#🇳🇱
+hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9455/?sni=sub.mogg-vpn.ru#🇳🇱
