@@ -1,9 +1,10 @@
 hy2://6da2c981-8c77-4340-bda3-93399b7aea26@store.blog-forme.ru:443?sni=store.blog-forme.ru#hysteria2-1942159702
 hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@edge-ru8.dataload-cdn.ru:8446?sni=edge-ru8.dataload-cdn.ru#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20HY2%20%7C%203156
-hysteria2://5aa32d6c-5dd3-4fec-a680-7dcb78061207@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20t.me/rghoddoosi%20%D8%B1%D8%B3%D9%88%D9%84%20%D9%82%D8%AF%D9%88%D8%B3%DB%8C%20-%2083
 hysteria2://67a1454f-5a95-4e30-9723-1ffcbe7e97f9@wopa3.api3-max.ru:443?sni=wopa3.api3-max.ru&path=%2F#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 hysteria2://BWAFlp8g53@hys28.wba-pn.ru:443?insecure=1#NL
+hysteria2://GIFCjtpiGVOsrCy2kgBmgndXX5lUP7Eb@94.141.102.196:21?sni=fin9.cft-razor.online#%5B%F0%9F%87%A9%F0%9F%87%AA%20DE%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 hysteria2://OD6gGbGU9a@hys26.wba-pn.ru:443?sni=hys26.wba-pn.ru#NL
 hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@big2.cf-data-sync.ru:443#NL
+hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@109.107.189.78:443?sni=arena-pl.lalibobi.online#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
 hysteria2://wrSuBorIlf@hys9.wba-pn.ru:443?insecure=1#NL
 vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?&security=reality&flow=xtls-rprx-vision&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07&fp=firefox&sni=plcdn-a1.msemse.ru&type=tcp&headerType=none&host=plcdn-a1.msemse.ru&path=%2F#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
