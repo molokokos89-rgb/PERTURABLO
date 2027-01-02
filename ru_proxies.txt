@@ -1,9 +1,6 @@
 hy2://6da2c981-8c77-4340-bda3-93399b7aea26@store.blog-forme.ru:443?sni=store.blog-forme.ru#hysteria2-1942159702
 hysteria2://48139d20-931e-4e2b-83f5-8ea97d226c18@aestheticperforator.ru:8443?sni=aestheticperforator.ru&insecure=0&allowInsecure=0#%F0%9F%87%B8%F0%9F%87%AA%E7%91%9E%E5%85%B8%20baidu365.org%2013.26MB%2Fs
 hysteria2://67a1454f-5a95-4e30-9723-1ffcbe7e97f9@wopa3.api3-max.ru:443?sni=wopa3.api3-max.ru&path=%2F#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
-hysteria2://7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe@82.117.87.133:20010?sni=g.play2go.gay&obfs=salamander&obfs-password=-bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
-hysteria2://7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe@82.117.87.133:20011?sni=metrics.prismix.cc&obfs=salamander&obfs-password=-bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
-hysteria2://BWAFlp8g53@hys28.wba-pn.ru:443?insecure=1#NL
 hysteria2://OD6gGbGU9a@hys26.wba-pn.ru:443?sni=hys26.wba-pn.ru#NL
-hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@arena-pl.lalibobi.online:443?sni=arena-pl.lalibobi.online#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
-hysteria2://wrSuBorIlf@hys9.wba-pn.ru:443?insecure=1#NL
+hysteria2://ce5d0e6c-ba0d-4a72-8ebb-7f192e874c70@194.61.234.86:39488?sni=live.anime-together.club#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
+hysteria2://ce5d0e6c-ba0d-4a72-8ebb-7f192e874c70@live.anime-together.club:39488?sni=live.anime-together.club&security=tls#%40happ_tmn
